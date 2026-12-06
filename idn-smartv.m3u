@@ -2,11 +2,11 @@
 
 #EXTINF:-1 tvg-id="Trans 7.id"  tvg-logo="https://i.ibb.co.com/V37y7jf/trans7.png" group-title="INDONESIA", TRANS 7
 #EXTVLCOPT:http-user-agent=lgadrm.mpdplayer/v1;(Linux; Android 16; id; tfjGCdW)
-https://live.cnnindonesia.com/trans7/smil:trans7/chunklist_w2685575259_b744100_sleng.m3u8
+https://live.cnbcindonesia.com/trans7/smil:trans7.smil/chunklist_w28350162_b344100_sleng.m3u8
 
 #EXTINF:-1 tvg-id="Trans TV.id" tvg-logo="https://i.ibb.co.com/k3S01Fh/transtv.png" group-title="INDONESIA", TRANS TV
 #EXTVLCOPT:http-user-agent=lgadrm.mpdplayer/v1;(Linux; Android 16; id; tfjGCdW)
-https://live.cnnindonesia.com/transtv/smil:transtv/chunklist_w2685575259_b744100_sleng.m3u8
+https://live.cnbcindonesia.com/transtv/smil:transtv.smil/chunklist_w1482378873_b344100_sleng.m3u8
 
 #EXTINF:-1 tvg-id="RTV.id" tvg-logo="https://raw.githubusercontent.com/xetya77/XETYATV/refs/heads/main/logo/nasional/rtv.png" group-title="INDONESIA",RTV
 https://op-flashcon-digdayahd-1.dens.tv/h/h10/02.m3u8
